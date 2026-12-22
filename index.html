@@ -174,7 +174,7 @@ plugins: []
                 <nav class="hidden md:flex items-center gap-1">
                     <button onclick="navigate('home')" id="nav-home" class="nav-btn transition-colors duration-200 text-xs font-medium rounded px-3 py-1.5 hover:text-white hover:bg-white/10 shadow-sm shadow-white/5 text-white">Home</button>
                     <button onclick="navigate('merch')" id="nav-merch" class="nav-btn transition-colors duration-200 text-xs font-medium rounded px-3 py-1.5 hover:text-white hover:bg-white/10 text-neutral-400">Merch</button>
-                    <!-- <button onclick="navigate('digital')" id="nav-digital" class="nav-btn transition-colors duration-200 text-xs font-medium text-neutral-400 rounded px-3 py-1.5 hover:text-white hover:bg-white/10">Digital</button> -->
+                    
                     
                 </nav>
                 <div class="w-6 h-6 flex-shrink-0"></div>
@@ -247,22 +247,7 @@ plugins: []
                     </div>
 
                     <!-- Digital Card (Hidden for now) -->
-                    <!--
-                    <div class="relative h-60 rounded-xl overflow-hidden border border-cyan-500/50 shadow-[0_0_40px_rgba(34,211,238,0.15)] group cursor-pointer bg-[#111] bg-gradient-to-br from-[#151515] via-[#111] to-neutral-900" onclick="navigate('digital')">
-                        <div class="flex group-hover:opacity-80 transition-opacity opacity-100 absolute top-0 right-0 bottom-0 left-0 items-center justify-center">
-                            <div class="absolute top-0 right-0 bottom-0 left-0 pointer-events-none">
-                                <div class="spline-container absolute top-0 left-0 w-full h-full z-0 bg-[#151515]">
-                                    <iframe src="https://my.spline.design/animatedshapeblend-1gCFHvLukjcmK6imbIAFLY2d/" frameborder="0" width="100%" height="100%"></iframe>
-                                </div>
-                            </div>
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="box" class="lucide lucide-box w-12 h-12 text-white drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>
-                        </div>
-                        <div class="absolute bottom-5 left-5">
-                            <span class="text-[10px] uppercase block font-semibold text-amber-500 tracking-widest mb-1 shadow-black">Coming Soon</span>
-                            <h3 class="text-lg font-medium text-cyan-600 tracking-tight drop-shadow-md">SaaS Automation</h3>
-                        </div>
-                    </div>
-                    -->
+                    
                 </div>
             </section>
 
@@ -396,89 +381,7 @@ plugins: []
             </section>
 
             <!-- DIGITAL PAGE (Hidden for now) -->
-            <!--
-            <section id="digital" class="page-section max-w-6xl mx-auto mt-10">
-                <div class="text-center mb-12">
-                    <h2 class="text-xl font-medium text-white tracking-tight">Digital Resources</h2>
-                    <p class="text-neutral-400 text-xs mt-1 font-light">Production ready assets &amp; SaaS.</p>
-                </div>
-                
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start justify-center">
-                    
-                    <div class="glass-panel p-6 sm:p-8 rounded-xl hover:bg-white/[0.04] transition-colors group border border-white/10 h-full flex flex-col relative md:col-span-2 max-w-3xl mx-auto w-full">
-                        <div class="flex flex-col gap-6">
-                            <div class="flex flex-col sm:flex-row items-start justify-between gap-4">
-                                <div class="flex items-start gap-4">
-                                    <div class="w-14 h-14 rounded-lg bg-indigo-500/10 border border-indigo-400/30 flex-shrink-0 flex items-center justify-center text-indigo-300 shadow-[0_0_15px_rgba(99,102,241,0.1)]">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="bot" class="lucide lucide-bot w-7 h-7"><path d="M12 8V4H8"></path><rect width="16" height="12" x="4" y="8" rx="2"></rect><path d="M2 14h2"></path><path d="M20 14h2"></path><path d="M15 13v2"></path><path d="M9 13v2"></path></svg>
-                                    </div>
-                                    <div>
-                                        <div class="flex items-center gap-3 mb-1">
-                                            <h3 class="text-xl font-semibold text-white tracking-tight">TitanFlow</h3>
-                                            <span class="text-[10px] uppercase tracking-wider text-indigo-300 bg-indigo-900/40 px-2 py-0.5 rounded border border-indigo-500/30 shadow-sm">v2.0</span>
-                                        </div>
-                                        <p class="text-xs text-neutral-400 font-light max-w-md">Autonomous lead intake, local storage &amp; SMS notification infrastructure.</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="relative w-full h-[280px] sm:h-[350px] md:h-auto md:aspect-[2.2/1] bg-[#0c0c0c] rounded-xl border border-white/10 overflow-hidden shadow-inner group/carousel">
-                                <div id="carousel-track" class="flex w-full h-full transition-transform duration-500 ease-in-out transform translate-x-0">
-                                    <div class="w-full h-full flex-shrink-0 relative bg-[#080808] overflow-hidden">
-                                        <div class="absolute inset-0 opacity-10" style="background-image: linear-gradient(#333 1px, transparent 1px), linear-gradient(90deg, #333 1px, transparent 1px); background-size: 40px 40px;"></div>
-                                        <div class="absolute inset-0 flex items-center justify-center p-2">
-                                            <div class="relative w-full h-full max-w-[800px] max-h-[400px] aspect-[2/1]">
-                                                <svg class="absolute inset-0 w-full h-full pointer-events-none" style="z-index: 1;" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid meet">
-                                                    <defs><linearGradient id="pipeGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#22d3ee;stop-opacity:0.2"></stop><stop offset="100%" style="stop-color:#6366f1;stop-opacity:0.2"></stop></linearGradient><filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3" result="coloredBlur"></feGaussianBlur><feMerge><feMergeNode in="coloredBlur"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter></defs>
-                                                    <path d="M80 200 L 240 200" stroke="#333" stroke-width="2" fill="none" stroke-dasharray="4 4"></path>
-                                                    <path d="M240 200 L 400 200" stroke="url(#pipeGrad)" stroke-width="3" fill="none"></path>
-                                                    <path d="M400 200 L 400 320" stroke="#333" stroke-width="2" fill="none"></path>
-                                                    <path d="M400 200 C 500 200, 500 100, 640 100" stroke="#6366f1" stroke-width="2" fill="none" opacity="0.4"></path>
-                                                    <path d="M400 200 C 500 200, 500 300, 640 300" stroke="#d946ef" stroke-width="2" fill="none" opacity="0.4"></path>
-                                                    <circle r="3" fill="#22d3ee" filter="url(#glow)"><animateMotion dur="2.5s" repeatCount="indefinite" path="M80 200 L 400 200"></animateMotion></circle>
-                                                </svg>
-                                                <div class="absolute inset-0 w-full h-full">
-                                                    <div class="absolute left-[10%] top-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-1 sm:gap-2 z-10"><div class="w-8 h-8 sm:w-12 sm:h-12 rounded-full border border-white/10 bg-[#111] flex items-center justify-center shadow-lg"><iconify-icon icon="solar:user-linear" class="text-neutral-400 text-sm sm:text-xl"></iconify-icon></div><span class="text-[8px] sm:text-[9px] text-neutral-500 font-mono tracking-widest uppercase">Lead</span></div>
-                                                    <div class="absolute left-[30%] top-1/2 -translate-x-1/2 -translate-y-1/2 z-10"><div class="px-2 sm:px-3 py-1 sm:py-2 rounded-lg border border-cyan-500/20 bg-[#111] flex items-center gap-1 sm:gap-2 shadow-[0_0_15px_rgba(34,211,238,0.05)]"><iconify-icon icon="solar:letter-linear" class="text-cyan-400 text-xs sm:text-sm"></iconify-icon><span class="text-[8px] sm:text-[10px] font-mono text-cyan-100 whitespace-nowrap">IMAP:993</span></div></div>
-                                                    <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20"><div class="relative w-16 h-16 sm:w-24 sm:h-24 rounded-full border border-white/10 bg-[#0a0a0a] flex items-center justify-center shadow-2xl animate-[pulse-ring_4s_infinite]"><div class="absolute inset-0 rounded-full border border-indigo-500/30 border-t-transparent animate-spin duration-[3s]"></div><div class="flex flex-col items-center"><iconify-icon icon="solar:cpu-bolt-linear" class="text-indigo-400 text-xl sm:text-3xl mb-0.5 sm:mb-1"></iconify-icon><span class="text-[7px] sm:text-[9px] font-bold tracking-widest text-indigo-200">ENGINE</span></div></div></div>
-                                                    <div class="absolute left-1/2 -translate-x-1/2 top-[80%] flex flex-col items-center gap-1 z-10"><div class="w-8 h-8 sm:w-10 sm:h-10 bg-[#111] rounded border border-white/10 flex items-center justify-center"><iconify-icon icon="solar:database-linear" class="text-emerald-400 text-sm sm:text-lg"></iconify-icon></div><span class="text-[7px] sm:text-[8px] text-emerald-500/80 font-mono">SQLite</span></div>
-                                                    <div class="absolute left-[80%] top-[25%] -translate-x-1/2 -translate-y-1/2 flex items-center gap-2 sm:gap-3 z-10 flex-row-reverse text-left"><div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-indigo-900/10 border border-indigo-500/30 flex items-center justify-center shadow-[0_0_15px_rgba(99,102,241,0.2)]"><iconify-icon icon="solar:smartphone-linear" class="text-indigo-400 text-sm sm:text-lg"></iconify-icon></div><div class="hidden sm:block text-right"><div class="text-[10px] font-bold text-white">SMS Alert</div><div class="text-[8px] text-indigo-400 font-mono">Twilio API</div></div></div>
-                                                    <div class="absolute left-[80%] top-[75%] -translate-x-1/2 -translate-y-1/2 flex items-center gap-2 sm:gap-3 z-10 flex-row-reverse text-left"><div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-fuchsia-900/10 border border-fuchsia-500/30 flex items-center justify-center shadow-[0_0_15px_rgba(217,70,239,0.2)]"><iconify-icon icon="solar:plain-linear" class="text-fuchsia-400 text-sm sm:text-lg"></iconify-icon></div><div class="hidden sm:block text-right"><div class="text-[10px] font-bold text-white">Auto-Reply</div><div class="text-[8px] text-fuchsia-400 font-mono">SMTP Relay</div></div></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="w-full h-full flex-shrink-0 relative bg-[#0c0c0c] flex items-center justify-center p-4 sm:p-8">
-                                        <div class="w-full h-full bg-[#080808] rounded-lg border border-white/5 p-4 font-mono text-xs overflow-hidden relative">
-                                            <div class="flex items-center gap-1.5 mb-3 border-b border-white/5 pb-2">
-                                                <div class="w-2.5 h-2.5 rounded-full bg-red-500/50"></div><div class="w-2.5 h-2.5 rounded-full bg-yellow-500/50"></div><div class="w-2.5 h-2.5 rounded-full bg-green-500/50"></div><span class="ml-2 text-neutral-500 text-[10px]">knoetix-cli — -zsh</span>
-                                            </div>
-                                            <div class="space-y-1">
-                                                <div class="flex gap-2 text-neutral-400"><span class="text-green-400">➜</span><span>~ starting TitanFlow daemon...</span></div>
-                                                <div class="text-neutral-500">[INFO] Watcher active on port 993 (IMAP)</div>
-                                                <div class="text-neutral-300 opacity-0 animate-[fadeIn_0.5s_ease-out_1s_forwards]"><span class="text-blue-400">✓</span> New lead detected: <span class="text-white">user@example.com</span></div>
-                                                <div class="text-neutral-300 opacity-0 animate-[fadeIn_0.5s_ease-out_2s_forwards]"><span class="text-blue-400">✓</span> Parsed intention: <span class="text-yellow-200">"Purchase Inquiry"</span></div>
-                                                <div class="text-neutral-300 opacity-0 animate-[fadeIn_0.5s_ease-out_3s_forwards]"><span class="text-blue-400">✓</span> DB Entry: <span class="text-neutral-400">id_9283 inserted</span></div>
-                                                <div class="text-neutral-300 opacity-0 animate-[fadeIn_0.5s_ease-out_4s_forwards]"><span class="text-purple-400">»</span> Triggering Twilio Webhook... <span class="text-green-400">200 OK</span></div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <button onclick="prevSlide()" class="absolute left-4 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center backdrop-blur-sm transition-opacity opacity-0 group-hover/carousel:opacity-100 hover:scale-105 active:scale-95"><iconify-icon icon="solar:alt-arrow-left-linear" class="text-white"></iconify-icon></button>
-                                <button onclick="nextSlide()" class="absolute right-4 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center backdrop-blur-sm transition-opacity opacity-0 group-hover/carousel:opacity-100 hover:scale-105 active:scale-95"><iconify-icon icon="solar:alt-arrow-right-linear" class="text-white"></iconify-icon></button>
-                                <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-20"><div id="dot-0" class="w-1.5 h-1.5 rounded-full bg-white transition-all cursor-pointer shadow-[0_0_5px_rgba(255,255,255,0.5)]" onclick="goToSlide(0)"></div><div id="dot-1" class="w-1.5 h-1.5 rounded-full bg-white/30 hover:bg-white/60 transition-all cursor-pointer" onclick="goToSlide(1)"></div></div>
-                            </div>
-                            <div class="w-full flex items-center justify-center py-2"><span class="text-[10px] font-semibold uppercase tracking-widest text-amber-500 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full shadow-[0_0_10px_rgba(245,158,11,0.1)]">Coming Soon</span></div>
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-3 px-1">
-                                <div class="flex items-center gap-3 p-2 rounded hover:bg-white/[0.02] transition-colors"><div class="w-8 h-8 rounded bg-neutral-800/50 flex items-center justify-center text-emerald-400"><iconify-icon icon="solar:database-linear" class="text-lg"></iconify-icon></div><div class="flex flex-col"><span class="text-xs text-white font-medium">SQLite Storage</span><span class="text-[10px] text-neutral-500">Local 'leads.db' persistence</span></div></div>
-                                <div class="flex items-center gap-3 p-2 rounded hover:bg-white/[0.02] transition-colors"><div class="w-8 h-8 rounded bg-neutral-800/50 flex items-center justify-center text-indigo-400"><iconify-icon icon="solar:server-square-linear" class="text-lg"></iconify-icon></div><div class="flex flex-col"><span class="text-xs text-white font-medium">IMAP/SMTP Loop</span><span class="text-[10px] text-neutral-500">60s poll interval</span></div></div>
-                                <div class="flex items-center gap-3 p-2 rounded hover:bg-white/[0.02] transition-colors"><div class="w-8 h-8 rounded bg-neutral-800/50 flex items-center justify-center text-purple-400"><iconify-icon icon="solar:clock-circle-linear" class="text-lg"></iconify-icon></div><div class="flex flex-col"><span class="text-xs text-white font-medium">Auto-Followups</span><span class="text-[10px] text-neutral-500">Scheduled sequence logic</span></div></div>
-                                <div class="flex items-center gap-3 p-2 rounded hover:bg-white/[0.02] transition-colors"><div class="w-8 h-8 rounded bg-neutral-800/50 flex items-center justify-center text-pink-400"><iconify-icon icon="solar:smartphone-linear" class="text-lg"></iconify-icon></div><div class="flex flex-col"><span class="text-xs text-white font-medium">Twilio API</span><span class="text-[10px] text-neutral-500">Instant owner SMS alerts</span></div></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            -->
+            
 
             
         </main>
@@ -507,6 +410,9 @@ plugins: []
         <div class="glass-panel relative w-full max-w-lg rounded-xl p-8 bg-[#111] shadow-2xl border border-white/10">
             <button onclick="closePolicy()" class="absolute top-4 right-4 text-neutral-400 hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
             <h3 class="text-lg font-medium text-white mb-6 tracking-tight">Refund &amp; Cancellation Policy</h3>
+            <div class="mb-6 p-3 rounded border border-amber-500/30 bg-amber-900/10">
+                <p class="text-amber-300 text-xs font-mono">⚠ Demo site — no real transactions.</p>
+            </div>
             <div class="space-y-6"><div><div class="flex items-center gap-2 mb-2 text-cyan-400"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="shirt" class="lucide lucide-shirt w-4 h-4"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"></path></svg><span class="text-xs font-semibold uppercase tracking-wider">Physical Merchandise</span></div><p class="text-xs text-neutral-300 leading-relaxed">30-day return policy on all unworn items. Shipping costs are non-refundable.</p></div><div><div class="flex items-center gap-2 mb-2 text-fuchsia-400"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="zap" class="lucide lucide-zap w-4 h-4"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg><span class="text-xs font-semibold uppercase tracking-wider">Digital Services</span></div><p class="text-xs text-neutral-300 leading-relaxed">14-day money-back guarantee on all digital subscriptions. Cancel anytime.</p></div></div>
         </div>
     </div>
@@ -522,6 +428,9 @@ plugins: []
                 </button>
             </div>
             <div class="p-6 overflow-y-auto custom-scrollbar text-xs text-neutral-400 leading-relaxed space-y-4">
+                <div class="mb-4 p-3 rounded border border-amber-500/30 bg-amber-900/10">
+                    <p class="text-amber-300 text-xs font-mono">⚠ This is a portfolio demo site. No real orders are processed and no personal data is collected. The policy below is sample text from the original Knoetix storefront preserved to demonstrate full legal-page implementation.</p>
+                </div>
                 <p class="text-neutral-500 font-mono mb-4">Last updated: January 14, 2026</p>
                 <p>Knoetix operates this store and website, including all related information, content, features, tools, products and services, in order to provide you, the customer, with a curated shopping experience (the "Services"). Knoetix is powered by Shopify, which enables us to provide the Services to you. This Privacy Policy describes how we collect, use, and disclose your personal information when you visit, use, or make a purchase or other transaction using the Services or otherwise communicate with us. If there is a conflict between our Terms of Service and this Privacy Policy, this Privacy Policy controls with respect to the collection, processing, and disclosure of your personal information.</p>
                 <p>Please read this Privacy Policy carefully. By using and accessing any of the Services, you acknowledge that you have read this Privacy Policy and understand the collection, use, and disclosure of your information as described in this Privacy Policy.</p>
@@ -598,7 +507,7 @@ plugins: []
         <div class="glass-panel relative w-full max-w-sm rounded-xl p-6 bg-[#111] shadow-2xl border border-white/10 text-center">
             <button onclick="closeContact()" class="absolute top-4 right-4 text-neutral-400 hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
             <div class="flex justify-center mb-4"><div class="w-12 h-12 rounded-full bg-cyan-900/30 flex items-center justify-center border border-cyan-500/20"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="mail" class="lucide lucide-mail w-6 h-6 text-cyan-400"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></div></div>
-            <h3 class="text-lg font-medium text-white mb-2 tracking-tight">Contact Us</h3><p class="text-xs text-neutral-400 mb-6 leading-relaxed">Should you have any questions about our privacy practices &amp; products email us at knoetixnyc@gmail.com</p>
+            <h3 class="text-lg font-medium text-white mb-2 tracking-tight">Contact Us</h3><p class="text-xs text-neutral-400 mb-6 leading-relaxed">Portfolio piece by Noel M. — for freelance Shopify / web dev inquiries reach out at knoetixnyc@gmail.com</p>
             <div class="flex items-center gap-2 bg-white/5 border border-white/10 rounded-lg p-3 group hover:border-cyan-500/30 transition-colors"><span id="email-text" class="text-sm font-mono text-neutral-200 flex-1 text-left truncate">knoetixnyc@gmail.com</span><button onclick="copyEmail()" class="text-neutral-400 hover:text-white transition-colors" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="copy" class="lucide lucide-copy w-4 h-4"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg></button></div>
         </div>
     </div>
@@ -648,26 +557,6 @@ plugins: []
                 } 
             }); 
             window.scrollTo(0,0); 
-            
-            const fxRoot = document.getElementById('fx-root'); 
-            paintActive = (pageId === 'paint'); // Set Active Flag
-
-            if (paintActive) { 
-                fxRoot.style.opacity = '0'; 
-                if(!paintInited) { setTimeout(initMQTT, 500); paintInited = true; } 
-                
-                // PAUSE BACKGROUND ON MOBILE/PAINT MODE
-                if (window.bgInstance && window.bgInstance.pause) {
-                    window.bgInstance.pause();
-                }
-            } else { 
-                fxRoot.style.opacity = '1';
-                // RESUME BACKGROUND
-                if (window.bgInstance && window.bgInstance.resume) {
-                    window.bgInstance.resume();
-                }
-            } 
-            
         }
 
         function goToSlide(n) { const track = document.getElementById('carousel-track'); const dot0 = document.getElementById('dot-0'); const dot1 = document.getElementById('dot-1'); currSlide = n; if (currSlide > 1) currSlide = 0; if (currSlide < 0) currSlide = 1; track.style.transform = `translateX(-${currSlide * 100}%)`; if (currSlide === 0) { dot0.classList.replace('bg-white/30', 'bg-white'); dot0.classList.add('shadow-[0_0_5px_rgba(255,255,255,0.5)]'); dot1.classList.replace('bg-white', 'bg-white/30'); dot1.classList.remove('shadow-[0_0_5px_rgba(255,255,255,0.5)]'); } else { dot1.classList.replace('bg-white/30', 'bg-white'); dot1.classList.add('shadow-[0_0_5px_rgba(255,255,255,0.5)]'); dot0.classList.replace('bg-white', 'bg-white/30'); dot0.classList.remove('shadow-[0_0_5px_rgba(255,255,255,0.5)]'); } }
